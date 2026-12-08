@@ -1,5 +1,30 @@
 # @zag-js/svelte
 
+## 2.0.0-next.5
+
+### Patch Changes
+
+- [#3648](https://github.com/chakra-ui/zag/pull/3648)
+  [`39f861b`](https://github.com/chakra-ui/zag/commit/39f861b639543f16800b2c36c5dbeaf26329a2af) Thanks
+  [@github-actions](https://github.com/apps/github-actions)! - - Fix a stale value and a `derived_inert` warning when a
+  machine reads a prop or `id` computed from a `$derived` after the component unmounts. Reads after unmount now return
+  the values from when the component unmounted.
+
+  - Fix the `portal` action blurring a focused element inside the portalled node whenever its options update.
+
+  - Fix events sent before the machine starts being dropped. They now run once it starts, so an input focused by an
+    action or attachment enters its focused state and handles typing.
+  - Register each machine while it runs, so `subscribeMachines` from `@zag-js/core` hears it.
+
+- Updated dependencies [[`d2eea73`](https://github.com/chakra-ui/zag/commit/d2eea73a92378e76e6202d1464610dc47e3419e5),
+  [`ad2ca94`](https://github.com/chakra-ui/zag/commit/ad2ca942d9021d07e0db448b34b2b69fa85b1636),
+  [`8459e4e`](https://github.com/chakra-ui/zag/commit/8459e4e1182354d237a4debe8b187ee59eacd83c),
+  [`3193852`](https://github.com/chakra-ui/zag/commit/3193852eb312d15617838f053e37783a5bf194f6),
+  [`3193852`](https://github.com/chakra-ui/zag/commit/3193852eb312d15617838f053e37783a5bf194f6)]:
+  - @zag-js/core@2.0.0-next.5
+  - @zag-js/utils@2.0.0-next.5
+  - @zag-js/types@2.0.0-next.5
+
 ## 2.0.0-next.4
 
 ### Patch Changes

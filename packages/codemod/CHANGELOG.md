@@ -1,5 +1,22 @@
 # @zag-js/codemod
 
+## 2.0.0-next.5
+
+### Patch Changes
+
+- [#3648](https://github.com/chakra-ui/zag/pull/3648)
+  [`067c3ff`](https://github.com/chakra-ui/zag/commit/067c3ff8203c298a3fcfab5eb839cb24f8951714) Thanks
+  [@github-actions](https://github.com/apps/github-actions)! - - Add a note when a stylesheet targets
+  `[data-radio-group-indicator]`, pointing to `@zag-js/segmented-control`.
+
+- [#3648](https://github.com/chakra-ui/zag/pull/3648)
+  [`bd969b6`](https://github.com/chakra-ui/zag/commit/bd969b6d13a3eaaad0e15cb430029a0b2e1030df) Thanks
+  [@github-actions](https://github.com/apps/github-actions)! - - Add a rewrite for toggle's `onPressedChange`, which now
+  receives `{ pressed }` instead of a boolean.
+  - Remove tooltip's `closeOnPointerDown` and report the new `interactive` default.
+  - Report tooltip's removed `aria-label` prop.
+  - Remove tooltip's `closeOnEscape` and `closeOnScroll`, with a note on the new behavior.
+
 ## 2.0.0-next.4
 
 ### Minor Changes

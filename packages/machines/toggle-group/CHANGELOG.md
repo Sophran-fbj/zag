@@ -1,5 +1,33 @@
 # @zag-js/toggle-group
 
+## 2.0.0-next.5
+
+### Patch Changes
+
+- [#3648](https://github.com/chakra-ui/zag/pull/3648)
+  [`6717f48`](https://github.com/chakra-ui/zag/commit/6717f4844c12d0ab0b280bfce55505aad61ffc87) Thanks
+  [@github-actions](https://github.com/apps/github-actions)! - - Fix extra tab stops inside a toolbar: the group gives
+  up its tab stop when focus moves to another item of the toolbar.
+
+  - Fix the first Tab into the group to focus the pressed item, or the first item when none is pressed.
+
+  - Fix the root adding an extra tab stop when `rovingFocus` is `false`.
+
+  - Fix prop descriptions that described a single toggle instead of the group, and add descriptions for `getRootProps`,
+    `getItemProps` and the item props.
+
+- Updated dependencies [[`d2eea73`](https://github.com/chakra-ui/zag/commit/d2eea73a92378e76e6202d1464610dc47e3419e5),
+  [`ad2ca94`](https://github.com/chakra-ui/zag/commit/ad2ca942d9021d07e0db448b34b2b69fa85b1636),
+  [`3193852`](https://github.com/chakra-ui/zag/commit/3193852eb312d15617838f053e37783a5bf194f6),
+  [`8459e4e`](https://github.com/chakra-ui/zag/commit/8459e4e1182354d237a4debe8b187ee59eacd83c),
+  [`3193852`](https://github.com/chakra-ui/zag/commit/3193852eb312d15617838f053e37783a5bf194f6),
+  [`3193852`](https://github.com/chakra-ui/zag/commit/3193852eb312d15617838f053e37783a5bf194f6)]:
+  - @zag-js/core@2.0.0-next.5
+  - @zag-js/utils@2.0.0-next.5
+  - @zag-js/dom-query@2.0.0-next.5
+  - @zag-js/types@2.0.0-next.5
+  - @zag-js/anatomy@2.0.0-next.5
+
 ## 2.0.0-next.4
 
 ### Patch Changes

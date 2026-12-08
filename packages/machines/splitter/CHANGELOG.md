@@ -1,5 +1,41 @@
 # @zag-js/splitter
 
+## 2.0.0-next.5
+
+### Minor Changes
+
+- [#3648](https://github.com/chakra-ui/zag/pull/3648)
+  [`74fbb3e`](https://github.com/chakra-ui/zag/commit/74fbb3e30b982d8ba2c808d71cfe75935ac15e4d) Thanks
+  [@github-actions](https://github.com/apps/github-actions)! - - Add `data-collapsed` to a collapsed panel.
+
+- [#3648](https://github.com/chakra-ui/zag/pull/3648)
+  [`74fbb3e`](https://github.com/chakra-ui/zag/commit/74fbb3e30b982d8ba2c808d71cfe75935ac15e4d) Thanks
+  [@github-actions](https://github.com/apps/github-actions)! - - Add `largeStep` to set how far `Shift` and an arrow key
+  move a handle.
+
+- [#3648](https://github.com/chakra-ui/zag/pull/3648)
+  [`74fbb3e`](https://github.com/chakra-ui/zag/commit/74fbb3e30b982d8ba2c808d71cfe75935ac15e4d) Thanks
+  [@github-actions](https://github.com/apps/github-actions)! - - Add `reason` to `onResize` and `onResizeEnd` details:
+  `drag`, `keyboard`, `double-click` or `script`.
+
+### Patch Changes
+
+- [#3648](https://github.com/chakra-ui/zag/pull/3648)
+  [`3193852`](https://github.com/chakra-ui/zag/commit/3193852eb312d15617838f053e37783a5bf194f6) Thanks
+  [@github-actions](https://github.com/apps/github-actions)! - - Follow only the pointer that started a drag, and end
+  drags when the window loses focus or a context menu opens.
+- Updated dependencies [[`d2eea73`](https://github.com/chakra-ui/zag/commit/d2eea73a92378e76e6202d1464610dc47e3419e5),
+  [`ad2ca94`](https://github.com/chakra-ui/zag/commit/ad2ca942d9021d07e0db448b34b2b69fa85b1636),
+  [`3193852`](https://github.com/chakra-ui/zag/commit/3193852eb312d15617838f053e37783a5bf194f6),
+  [`8459e4e`](https://github.com/chakra-ui/zag/commit/8459e4e1182354d237a4debe8b187ee59eacd83c),
+  [`3193852`](https://github.com/chakra-ui/zag/commit/3193852eb312d15617838f053e37783a5bf194f6),
+  [`3193852`](https://github.com/chakra-ui/zag/commit/3193852eb312d15617838f053e37783a5bf194f6)]:
+  - @zag-js/core@2.0.0-next.5
+  - @zag-js/utils@2.0.0-next.5
+  - @zag-js/dom-query@2.0.0-next.5
+  - @zag-js/types@2.0.0-next.5
+  - @zag-js/anatomy@2.0.0-next.5
+
 ## 2.0.0-next.4
 
 ### Minor Changes
